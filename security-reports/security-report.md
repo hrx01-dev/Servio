@@ -1,13 +1,13 @@
 # 🛡️ Repository Security Audit Report
 
-**Timestamp:** 2026-11-30T08:31:45.586Z  
+**Timestamp:** 2026-12-01T02:16:58.812Z  
 **Overall Status:** ❌ **FAIL**  
 
 ## 📊 Executive Summary
 
 | Category | Critical | High | Moderate | Low | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Dependencies (npm audit)** | 1 | 24 | 26 | 1 | 52 |
+| **Dependencies (npm audit)** | 1 | 24 | 25 | 1 | 51 |
 | **Secret Scanning** | 0 | 0 | 0 | 0 | 0 |
 | **Static Code Analysis (SAST)** | 0 | 0 | 0 | 7 | 7 |
 | **Configuration Checks** | 0 | 0 | 0 | 0 | 0 |
@@ -16,7 +16,7 @@
 
 ## 📦 1. Dependency Vulnerabilities
 
-Found **52** vulnerabilities in dependencies.
+Found **51** vulnerabilities in dependencies.
 
 | Package | Severity | Via / Advisory | Fix Available |
 | :--- | :---: | :--- | :---: |
@@ -31,8 +31,7 @@ Found **52** vulnerabilities in dependencies.
 | `@typescript-eslint/typescript-estree` | **MODERATE** | minimatch | ✅ Yes |
 | `@typescript-eslint/utils` | **MODERATE** | @typescript-eslint/typescript-estree | ✅ Yes |
 | `@vercel/build-utils` | **HIGH** | @vercel/python-analysis | ✅ Yes |
-| `@vercel/nft` | **MODERATE** | glob | ✅ Yes |
-| `@vercel/node` | **HIGH** | @vercel/build-utils, @vercel/nft, @vercel/static-config, path-to-regexp, undici | ✅ Yes |
+| `@vercel/node` | **HIGH** | @vercel/build-utils, @vercel/static-config, path-to-regexp, undici | ✅ Yes |
 | `@vercel/python-analysis` | **HIGH** | js-yaml, minimatch, smol-toml, zod | ✅ Yes |
 | `@vercel/static-config` | **MODERATE** | ajv | ✅ Yes |
 | `@vitest/coverage-v8` | **MODERATE** | vitest | ✅ Yes |

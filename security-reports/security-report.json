@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-11-30T08:31:45.586Z",
+  "timestamp": "2026-12-01T02:16:58.812Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 5651,
-    "totalIssues": 52,
+    "durationMs": 4506,
+    "totalIssues": 51,
     "critical": 1,
     "high": 24,
-    "moderate": 26
+    "moderate": 25
   },
   "dependencyAudit": {
     "vulnerabilities": {
       "info": 0,
       "low": 1,
-      "moderate": 26,
+      "moderate": 25,
       "high": 24,
       "critical": 1,
-      "total": 52
+      "total": 51
     },
     "advisories": [
       {
@@ -85,15 +85,9 @@
         "fixAvailable": true
       },
       {
-        "package": "@vercel/nft",
-        "severity": "MODERATE",
-        "via": "glob",
-        "fixAvailable": true
-      },
-      {
         "package": "@vercel/node",
         "severity": "HIGH",
-        "via": "@vercel/build-utils, @vercel/nft, @vercel/static-config, path-to-regexp, undici",
+        "via": "@vercel/build-utils, @vercel/static-config, path-to-regexp, undici",
         "fixAvailable": true
       },
       {
