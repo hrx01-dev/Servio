@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-01T02:16:58.812Z",
+  "timestamp": "2026-12-01T22:43:09.503Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 4506,
-    "totalIssues": 51,
-    "critical": 1,
-    "high": 24,
-    "moderate": 25
+    "durationMs": 4700,
+    "totalIssues": 53,
+    "critical": 3,
+    "high": 25,
+    "moderate": 24
   },
   "dependencyAudit": {
     "vulnerabilities": {
       "info": 0,
       "low": 1,
-      "moderate": 25,
-      "high": 24,
-      "critical": 1,
-      "total": 51
+      "moderate": 24,
+      "high": 25,
+      "critical": 3,
+      "total": 53
     },
     "advisories": [
       {
@@ -145,6 +145,12 @@
         "fixAvailable": true
       },
       {
+        "package": "cross-spawn",
+        "severity": "CRITICAL",
+        "via": "cross-spawn: Command injection on Windows when spawning batch files",
+        "fixAvailable": true
+      },
+      {
         "package": "fast-xml-parser",
         "severity": "HIGH",
         "via": "fast-xml-parser: Repeated DOCTYPE declarations reset entity expansion limits, fast-xml-parser: Quadratic CPU consumption scanning unterminated stop-node tags",
@@ -183,7 +189,7 @@
       {
         "package": "glob",
         "severity": "MODERATE",
-        "via": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, minimatch",
+        "via": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`, minimatch",
         "fixAvailable": true
       },
       {
@@ -201,7 +207,7 @@
       {
         "package": "minimatch",
         "severity": "HIGH",
-        "via": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern, minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments, minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions, minimatch has potential denial of service via globparts amplification",
+        "via": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern, minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments, minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions, minimatch has potential denial of service via globparts amplification, minimatch: minimatch.escape() output matches more or less than the literal input",
         "fixAvailable": true
       },
       {
@@ -230,8 +236,8 @@
       },
       {
         "package": "react-router",
-        "severity": "MODERATE",
-        "via": "React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass), React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration",
+        "severity": "HIGH",
+        "via": "React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass), React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration, React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization, React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
         "fixAvailable": true
       },
       {
@@ -310,6 +316,12 @@
         "package": "vitest",
         "severity": "MODERATE",
         "via": "@vitest/coverage-v8, @vitest/mocker, Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+        "fixAvailable": true
+      },
+      {
+        "package": "websocket-driver",
+        "severity": "CRITICAL",
+        "via": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header, websocket-driver: Message corruption and denial of service triggered by crafted client message, websocket-driver: Denial of service triggered by client sending a single pong frame, websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames, websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
         "fixAvailable": true
       },
       {
