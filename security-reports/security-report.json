@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-02T21:41:44.948Z",
+  "timestamp": "2026-12-04T01:09:16.713Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 1927,
+    "durationMs": 4838,
     "totalIssues": 53,
     "critical": 3,
     "high": 25,
@@ -321,7 +321,7 @@
       {
         "package": "websocket-driver",
         "severity": "CRITICAL",
-        "via": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header, websocket-driver: Message corruption and denial of service triggered by crafted client message, websocket-driver: Denial of service triggered by client sending a single pong frame, websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames, websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+        "via": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header, websocket-driver: Message corruption and denial of service triggered by crafted client message, websocket-driver: Denial of service triggered by client sending a single pong frame, websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames, websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed, websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
         "fixAvailable": true
       },
       {
