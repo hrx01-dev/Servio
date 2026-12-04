@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-04T13:55:00.519Z",
+  "timestamp": "2026-12-04T23:18:07.314Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 7253,
+    "durationMs": 1900,
     "totalIssues": 53,
     "critical": 3,
     "high": 25,
@@ -147,7 +147,7 @@
       {
         "package": "cross-spawn",
         "severity": "CRITICAL",
-        "via": "cross-spawn: Command injection on Windows when spawning batch files, cross-spawn: Argument injection on Windows via backslashes before a double quote",
+        "via": "cross-spawn: Command injection on Windows when spawning batch files, cross-spawn: Argument injection on Windows via backslashes before a double quote, cross-spawn: Command injection on Windows when the command is not a plain program name or path",
         "fixAvailable": true
       },
       {
