@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-04T23:18:07.314Z",
+  "timestamp": "2026-12-05T07:55:22.479Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 1900,
+    "durationMs": 2850,
     "totalIssues": 53,
     "critical": 3,
     "high": 25,
@@ -189,7 +189,7 @@
       {
         "package": "glob",
         "severity": "MODERATE",
-        "via": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`, minimatch",
+        "via": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`, Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces, minimatch",
         "fixAvailable": true
       },
       {
@@ -279,7 +279,7 @@
       {
         "package": "tar",
         "severity": "CRITICAL",
-        "via": "node-tar: Process crash via PAX numeric path type confusion, node-tar: Decompression/parse DoS via unlimited input, node-tar: Negative tar entry size causes infinite loop in archive replace, node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records, node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection, node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check), node-tar: Symlink linkpath containment bypass via entry paths ending in '/.', node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential, node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory, node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain, node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5), node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes, node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection, node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies, node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling , node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows), node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation, node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping, node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing, node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill, node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+        "via": "node-tar: Process crash via PAX numeric path type confusion, node-tar: Decompression/parse DoS via unlimited input, node-tar: Negative tar entry size causes infinite loop in archive replace, node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records, node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection, node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check), node-tar: Symlink linkpath containment bypass via entry paths ending in '/.', node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential, node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory, node-tar: Symlink target escapes the extraction directory through an in-archive symlink chain, node-tar: Symlink containment bypass via chained symlinks lets tar.x() create links that resolve outside the extraction directory (regression since 7.5.5), node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes, node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection, node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies, node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling , node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows), node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation, node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping, node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing, node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill, node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound, node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
         "fixAvailable": true
       },
       {
@@ -321,7 +321,7 @@
       {
         "package": "websocket-driver",
         "severity": "CRITICAL",
-        "via": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header, websocket-driver: Message corruption and denial of service triggered by crafted client message, websocket-driver: Denial of service triggered by client sending a single pong frame, websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames, websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed, websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+        "via": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header, websocket-driver: Message corruption and denial of service triggered by crafted client message, websocket-driver: Denial of service triggered by client sending a single pong frame, websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames, websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed, websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads, websocket-driver: Server crash triggered by client sending message data in the same TCP chunk as request headers, websocket-driver: Memory exhaustion triggered by client continuing to send message data after the server sent a Close frame",
         "fixAvailable": true
       },
       {
