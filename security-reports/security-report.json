@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-09T17:58:15.070Z",
+  "timestamp": "2026-12-10T08:52:39.202Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 5009,
+    "durationMs": 7462,
     "totalIssues": 53,
     "critical": 3,
     "high": 25,
@@ -231,7 +231,7 @@
       {
         "package": "protobufjs",
         "severity": "MODERATE",
-        "via": "protobufjs: Denial of Service via infinite loop in .proto option parsing",
+        "via": "protobufjs: Denial of Service via infinite loop in .proto option parsing, protobufjs: Unbounded recursion in Any.fromObject conversion, protobufjs: Malformed protobuf input can be decoded across field and message boundaries",
         "fixAvailable": true
       },
       {
