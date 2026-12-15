@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-14T20:59:32.525Z",
+  "timestamp": "2026-12-15T19:36:18.821Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 2718,
+    "durationMs": 5790,
     "totalIssues": 53,
     "critical": 3,
     "high": 25,
