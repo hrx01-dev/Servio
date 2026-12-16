@@ -1,13 +1,13 @@
 # 🛡️ Repository Security Audit Report
 
-**Timestamp:** 2026-12-15T19:36:18.821Z  
+**Timestamp:** 2026-12-16T09:13:59.607Z  
 **Overall Status:** ❌ **FAIL**  
 
 ## 📊 Executive Summary
 
 | Category | Critical | High | Moderate | Low | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Dependencies (npm audit)** | 3 | 25 | 24 | 1 | 53 |
+| **Dependencies (npm audit)** | 3 | 25 | 25 | 1 | 54 |
 | **Secret Scanning** | 0 | 0 | 0 | 0 | 0 |
 | **Static Code Analysis (SAST)** | 0 | 0 | 0 | 7 | 7 |
 | **Configuration Checks** | 0 | 0 | 0 | 0 | 0 |
@@ -16,7 +16,7 @@
 
 ## 📦 1. Dependency Vulnerabilities
 
-Found **53** vulnerabilities in dependencies.
+Found **54** vulnerabilities in dependencies.
 
 | Package | Severity | Via / Advisory | Fix Available |
 | :--- | :---: | :--- | :---: |
@@ -60,6 +60,7 @@ Found **53** vulnerabilities in dependencies.
 | `react-router-dom` | **MODERATE** | React Router: Open redirect leading to XSS, react-router | ✅ Yes |
 | `retry-request` | **MODERATE** | teeny-request | ✅ Yes |
 | `rimraf` | **MODERATE** | glob | ✅ Yes |
+| `semver` | **MODERATE** | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing, node-semver has Regular Expression Denial of Service (ReDoS) in range parsing | ✅ Yes |
 | `sharp` | **HIGH** | sharp: Vulnerabilities in libheif: GHSA-g89c-p67h-r497 and GHSA-2jg2-4ch7-h545, sharp : Vulnerability in librsvg dependency CVE-2026-96889 | ✅ Yes |
 | `smol-toml` | **HIGH** | smol-toml: Denial of Service via TOML documents containing thousands of consecutive commented lines, smol-toml: Denial of Service via malformed TOML documents, smol-toml: Quadratic-time parse() from parseKey rescanning to end of document on each key line | ✅ Yes |
 | `source-map-js` | **HIGH** | source-map-js allows event-loop denial of service through indexed source-map section offsets | ✅ Yes |
