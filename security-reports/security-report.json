@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-15T19:36:18.821Z",
+  "timestamp": "2026-12-16T09:13:59.607Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 5790,
-    "totalIssues": 53,
+    "durationMs": 5997,
+    "totalIssues": 54,
     "critical": 3,
     "high": 25,
-    "moderate": 24
+    "moderate": 25
   },
   "dependencyAudit": {
     "vulnerabilities": {
       "info": 0,
       "low": 1,
-      "moderate": 24,
+      "moderate": 25,
       "high": 25,
       "critical": 3,
-      "total": 53
+      "total": 54
     },
     "advisories": [
       {
@@ -256,6 +256,12 @@
         "package": "rimraf",
         "severity": "MODERATE",
         "via": "glob",
+        "fixAvailable": true
+      },
+      {
+        "package": "semver",
+        "severity": "MODERATE",
+        "via": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing, node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
         "fixAvailable": true
       },
       {
