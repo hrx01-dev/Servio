@@ -1,13 +1,13 @@
 # 🛡️ Repository Security Audit Report
 
-**Timestamp:** 2026-12-21T17:57:45.195Z  
+**Timestamp:** 2026-12-22T02:12:00.648Z  
 **Overall Status:** ❌ **FAIL**  
 
 ## 📊 Executive Summary
 
 | Category | Critical | High | Moderate | Low | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Dependencies (npm audit)** | 4 | 24 | 25 | 1 | 54 |
+| **Dependencies (npm audit)** | 4 | 25 | 25 | 1 | 55 |
 | **Secret Scanning** | 0 | 0 | 0 | 0 | 0 |
 | **Static Code Analysis (SAST)** | 0 | 0 | 0 | 7 | 7 |
 | **Configuration Checks** | 0 | 0 | 0 | 0 | 0 |
@@ -16,7 +16,7 @@
 
 ## 📦 1. Dependency Vulnerabilities
 
-Found **54** vulnerabilities in dependencies.
+Found **55** vulnerabilities in dependencies.
 
 | Package | Severity | Via / Advisory | Fix Available |
 | :--- | :---: | :--- | :---: |
@@ -48,11 +48,12 @@ Found **54** vulnerabilities in dependencies.
 | `firebase-admin` | **MODERATE** | @google-cloud/storage | ✅ Yes |
 | `follow-redirects` | **HIGH** | follow-redirects array-form headers bypass cross-origin credential stripping, follow-redirects sensitiveHeaders regex escaping can expose credential headers, follow-redirects: Cross-realm sensitiveHeaders arrays are discarded and custom credentials can follow redirects | ✅ Yes |
 | `gaxios` | **MODERATE** | uuid | ✅ Yes |
-| `glob` | **MODERATE** | Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`, Glob: Absolute `ignore` pattern silently bypassed when `root`/`cwd` path contains braces, minimatch | ✅ Yes |
+| `glob` | **MODERATE** | Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`, minimatch | ✅ Yes |
 | `google-gax` | **MODERATE** | rimraf | ✅ Yes |
 | `js-yaml` | **HIGH** | JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases, js-yaml: YAML merge-key chains can force quadratic CPU consumption, JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported, js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources | ✅ Yes |
 | `minimatch` | **HIGH** | minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern, minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments, minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions, minimatch has potential denial of service via globparts amplification, minimatch: minimatch.escape() output matches more or less than the literal input | ✅ Yes |
 | `nanoid` | **HIGH** | nanoid: non-secure generators can loop indefinitely with negative size, nanoid: custom generators can loop indefinitely when size is zero | ✅ Yes |
+| `parse5` | **HIGH** | parse5: denial of service through incorrect low-surrogate pairing | ✅ Yes |
 | `path-to-regexp` | **HIGH** | path-to-regexp outputs backtracking regular expressions | ✅ Yes |
 | `postcss` | **HIGH** | PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset, PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure | ✅ Yes |
 | `protobufjs` | **MODERATE** | protobufjs: Denial of Service via infinite loop in .proto option parsing, protobufjs: Unbounded recursion in Any.fromObject conversion, protobufjs: Malformed protobuf input can be decoded across field and message boundaries | ✅ Yes |
