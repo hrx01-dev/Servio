@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-23T19:03:41.138Z",
+  "timestamp": "2026-12-24T00:27:28.443Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 2337,
+    "durationMs": 9263,
     "totalIssues": 55,
     "critical": 4,
     "high": 25,
@@ -123,7 +123,7 @@
       {
         "package": "axios",
         "severity": "HIGH",
-        "via": "Axios: Prototype pollution gadget in fetch adapter can alter outbound requests, Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method, Axios: ReDoS in fromDataURI data: URL parser freezes the Node event loop (DoS), Axios: ReDoS (O(N²)) in shouldBypassProxy host normalization, reachable via untrusted redirect Location, Axios: Prototype Pollution Gadget in axios toFormData Options, Axios: HTTP/2 adapter bypasses configured DNS lookup and proxy controls, Axios: Denial of Service via Unhandled 'error' Event in HTTP/2 ClientHttp2Session Initialization, Axios: Header Injection via Inherited headers After Minimal Interceptor, Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders, Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection, Axios: CIDR-form NO_PROXY entries are ignored, causing proxy exclusion bypass for internal IP ranges, Axios: maxRedirects: 0 is not enforced by the fetch adapter, allowing redirect-based SSRF, axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup",
+        "via": "Axios: Prototype pollution gadget in fetch adapter can alter outbound requests, Axios: Prototype-Pollution Gadget in the Default Instance Allows Inherited Object.prototype.method to Override HTTP Method, Axios: ReDoS in fromDataURI data: URL parser freezes the Node event loop (DoS), Axios: ReDoS (O(N²)) in shouldBypassProxy host normalization, reachable via untrusted redirect Location, Axios: Prototype Pollution Gadget in axios toFormData Options, Axios: HTTP/2 adapter bypasses configured DNS lookup and proxy controls, Axios: Denial of Service via Unhandled 'error' Event in HTTP/2 ClientHttp2Session Initialization, Axios: Header Injection via Inherited headers After Minimal Interceptor, Axios: Fetch Adapter Header Injection via Inherited FormData getHeaders, Axios: Node HTTP adapter prototype-pollution gadget allows request socket hijack via inherited createConnection, Axios: CIDR-form NO_PROXY entries are ignored, causing proxy exclusion bypass for internal IP ranges, Axios: maxRedirects: 0 is not enforced by the fetch adapter, allowing redirect-based SSRF, axios: Prototype-polluted unsubscribe causes an uncaught exception in fetch signal cleanup, Axios: allowAbsoluteUrls bypass can redirect requests from a slash-only baseURL",
         "fixAvailable": true
       },
       {
