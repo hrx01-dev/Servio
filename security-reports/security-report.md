@@ -1,13 +1,13 @@
 # 🛡️ Repository Security Audit Report
 
-**Timestamp:** 2026-12-30T22:11:17.050Z  
+**Timestamp:** 2026-12-31T06:32:25.792Z  
 **Overall Status:** ❌ **FAIL**  
 
 ## 📊 Executive Summary
 
 | Category | Critical | High | Moderate | Low | Total |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **Dependencies (npm audit)** | 4 | 25 | 25 | 1 | 55 |
+| **Dependencies (npm audit)** | 4 | 25 | 24 | 1 | 54 |
 | **Secret Scanning** | 0 | 0 | 0 | 0 | 0 |
 | **Static Code Analysis (SAST)** | 0 | 0 | 0 | 7 | 7 |
 | **Configuration Checks** | 0 | 0 | 0 | 0 | 0 |
@@ -16,7 +16,7 @@
 
 ## 📦 1. Dependency Vulnerabilities
 
-Found **55** vulnerabilities in dependencies.
+Found **54** vulnerabilities in dependencies.
 
 | Package | Severity | Via / Advisory | Fix Available |
 | :--- | :---: | :--- | :---: |
@@ -31,7 +31,8 @@ Found **55** vulnerabilities in dependencies.
 | `@typescript-eslint/typescript-estree` | **MODERATE** | minimatch | ✅ Yes |
 | `@typescript-eslint/utils` | **MODERATE** | @typescript-eslint/typescript-estree | ✅ Yes |
 | `@vercel/build-utils` | **HIGH** | @vercel/python-analysis | ✅ Yes |
-| `@vercel/node` | **HIGH** | @vercel/build-utils, @vercel/static-config, path-to-regexp, undici | ✅ Yes |
+| `@vercel/nft` | **MODERATE** | glob | ✅ Yes |
+| `@vercel/node` | **HIGH** | @vercel/build-utils, @vercel/nft, @vercel/static-config, path-to-regexp, undici | ✅ Yes |
 | `@vercel/python-analysis` | **HIGH** | js-yaml, minimatch, smol-toml, zod | ✅ Yes |
 | `@vercel/static-config` | **MODERATE** | ajv | ✅ Yes |
 | `@vitest/coverage-v8` | **MODERATE** | vitest | ✅ Yes |
@@ -48,9 +49,8 @@ Found **55** vulnerabilities in dependencies.
 | `firebase-admin` | **MODERATE** | @google-cloud/storage | ✅ Yes |
 | `follow-redirects` | **HIGH** | follow-redirects array-form headers bypass cross-origin credential stripping, follow-redirects sensitiveHeaders regex escaping can expose credential headers, follow-redirects: Cross-realm sensitiveHeaders arrays are discarded and custom credentials can follow redirects | ✅ Yes |
 | `gaxios` | **MODERATE** | uuid | ✅ Yes |
-| `glob` | **MODERATE** | Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`, minimatch | ✅ Yes |
-| `google-gax` | **MODERATE** | rimraf | ✅ Yes |
-| `js-yaml` | **HIGH** | JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases, js-yaml: YAML merge-key chains can force quadratic CPU consumption, JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported, js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources | ✅ Yes |
+| `glob` | **MODERATE** | Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`, Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings, Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes, minimatch | ✅ Yes |
+| `js-yaml` | **HIGH** | JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases, js-yaml: YAML merge-key chains can force quadratic CPU consumption, JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported, js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources, js-yaml: Uncontrolled Resource Consumption | ✅ Yes |
 | `minimatch` | **HIGH** | minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern, minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments, minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions, minimatch has potential denial of service via globparts amplification, minimatch: minimatch.escape() output matches more or less than the literal input | ✅ Yes |
 | `nanoid` | **HIGH** | nanoid: non-secure generators can loop indefinitely with negative size, nanoid: custom generators can loop indefinitely when size is zero | ✅ Yes |
 | `parse5` | **HIGH** | parse5: denial of service through incorrect low-surrogate pairing | ✅ Yes |
@@ -60,7 +60,6 @@ Found **55** vulnerabilities in dependencies.
 | `react-router` | **HIGH** | React Router: Open redirect via backslash in <Link> and useNavigate (CVE-2025-68470 bypass), React Router: Arbitrary Constructor Injection via deserializeErrors() in React Router SSR Hydration, React Router: Open redirect via tab character in redirect() paths — bypass of the CVE-2026-53669 / CVE-2026-40181 normalization, React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling | ✅ Yes |
 | `react-router-dom` | **MODERATE** | React Router: Open redirect leading to XSS, react-router | ✅ Yes |
 | `retry-request` | **MODERATE** | teeny-request | ✅ Yes |
-| `rimraf` | **MODERATE** | glob | ✅ Yes |
 | `semver` | **MODERATE** | node-semver has Regular Expression Denial of Service (ReDoS) in range parsing, node-semver has Regular Expression Denial of Service (ReDoS) in range parsing | ✅ Yes |
 | `sharp` | **HIGH** | sharp: Vulnerabilities in libheif: GHSA-g89c-p67h-r497 and GHSA-2jg2-4ch7-h545, sharp : Vulnerability in librsvg dependency CVE-2026-96889 | ✅ Yes |
 | `smol-toml` | **HIGH** | smol-toml: Denial of Service via TOML documents containing thousands of consecutive commented lines, smol-toml: Denial of Service via malformed TOML documents, smol-toml: Quadratic-time parse() from parseKey rescanning to end of document on each key line | ✅ Yes |

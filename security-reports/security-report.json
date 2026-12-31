@@ -1,21 +1,21 @@
 {
-  "timestamp": "2026-12-30T22:11:17.050Z",
+  "timestamp": "2026-12-31T06:32:25.792Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 2994,
-    "totalIssues": 55,
+    "durationMs": 2617,
+    "totalIssues": 54,
     "critical": 4,
     "high": 25,
-    "moderate": 25
+    "moderate": 24
   },
   "dependencyAudit": {
     "vulnerabilities": {
       "info": 0,
       "low": 1,
-      "moderate": 25,
+      "moderate": 24,
       "high": 25,
       "critical": 4,
-      "total": 55
+      "total": 54
     },
     "advisories": [
       {
@@ -85,9 +85,15 @@
         "fixAvailable": true
       },
       {
+        "package": "@vercel/nft",
+        "severity": "MODERATE",
+        "via": "glob",
+        "fixAvailable": true
+      },
+      {
         "package": "@vercel/node",
         "severity": "HIGH",
-        "via": "@vercel/build-utils, @vercel/static-config, path-to-regexp, undici",
+        "via": "@vercel/build-utils, @vercel/nft, @vercel/static-config, path-to-regexp, undici",
         "fixAvailable": true
       },
       {
@@ -189,19 +195,13 @@
       {
         "package": "glob",
         "severity": "MODERATE",
-        "via": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`, minimatch",
-        "fixAvailable": true
-      },
-      {
-        "package": "google-gax",
-        "severity": "MODERATE",
-        "via": "rimraf",
+        "via": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal, Glob : `ignore` patterns lack the braceExpandMax limit applied to `pattern`, Glob: includeChildMatches:false ignore pattern built from unescaped directory name leaks children and suppresses siblings, Glob: Bypass of childrenIgnored() in GlobWalker.#step() and Processor.processPatterns() for Literal Path Prefixes, minimatch",
         "fixAvailable": true
       },
       {
         "package": "js-yaml",
         "severity": "HIGH",
-        "via": "JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases, js-yaml: YAML merge-key chains can force quadratic CPU consumption, JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported, js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources",
+        "via": "JS-YAML: Quadratic-complexity DoS in merge key handling via repeated aliases, js-yaml: YAML merge-key chains can force quadratic CPU consumption, JS-YAML: Quadratic CPU consumption in !!omap resolution (3.x and 4.x) — CVE-2026-59870 fix not backported, js-yaml: maxTotalMergeKeys does not limit CPU use for empty merge sources, js-yaml: Uncontrolled Resource Consumption",
         "fixAvailable": true
       },
       {
@@ -256,12 +256,6 @@
         "package": "retry-request",
         "severity": "MODERATE",
         "via": "teeny-request",
-        "fixAvailable": true
-      },
-      {
-        "package": "rimraf",
-        "severity": "MODERATE",
-        "via": "glob",
         "fixAvailable": true
       },
       {
