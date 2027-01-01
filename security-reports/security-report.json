@@ -1,8 +1,8 @@
 {
-  "timestamp": "2027-01-01T01:26:38.665Z",
+  "timestamp": "2027-01-01T12:53:33.376Z",
   "summary": {
     "status": "FAIL",
-    "durationMs": 7227,
+    "durationMs": 2071,
     "totalIssues": 54,
     "critical": 4,
     "high": 25,
